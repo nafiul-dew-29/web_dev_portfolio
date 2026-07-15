@@ -40,6 +40,7 @@ nav{
     justify-content: space-between;
     align-items: center;
     padding: 8px 0;
+
 }
 
 ul{
@@ -71,7 +72,7 @@ ul li a{
 /* hero style */
 
 .hero-parent-root{
-    background-color: #fff8f3FF;
+    background-color: #fff8f3;
 }
 
 .hero-parent{
@@ -100,6 +101,27 @@ ul li a{
 
 .left-btn-parent{
     margin-top: 16px;
+}
+
+/* about style */
+
+.about-parent{
+    background-color: #fff8f3;
+    margin: 70px auto;
+    padding: 70px;
+    border-radius: 5px;
+    text-align: center;
+
+}
+
+.about-parent p{
+    margin: 20px 0;
+}
+
+.about-box-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 
