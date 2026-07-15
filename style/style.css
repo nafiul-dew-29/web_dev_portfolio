@@ -2,8 +2,10 @@
     margin: 0;
     padding: 0;  
     font-family: "Open Sans", sans-serif;
+}
 
-
+img{
+    width: 100%;
 }
 
 /* common style */
@@ -17,12 +19,26 @@
     font-size: 20px;
     font-weight: bold;
 }
+
+.outline-btn{
+    background-color: white;
+    color: #fd6e0a;
+    border: none;
+    padding: 10px 12px;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bold;
+    border: 1px solid #fd6e0a;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
 nav{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    max-width: 1200px;
-    margin: auto;
     padding: 8px 0;
 }
 
@@ -51,4 +67,40 @@ ul li a{
 #logo-r{
     color: #fd6e0a;
 }
+
+/* hero style */
+
+.hero-parent-root{
+    background-color: #fff8f3FF;
+}
+
+.hero-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.hero-left h4{
+    font-size: 45px;
+    font-weight: 500;
+    color: #474747;
+}
+
+.hero-left h2{
+    font-size: 85px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.hero-left-p1{
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.left-btn-parent{
+    margin-top: 16px;
+}
+
+
 
