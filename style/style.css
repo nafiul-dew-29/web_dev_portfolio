@@ -114,6 +114,10 @@ ul li a{
 
 }
 
+.about-parent h2{
+    font-size: 35px;
+}
+
 .about-parent p{
     margin: 20px 0;
 }
@@ -122,6 +126,50 @@ ul li a{
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+/* what i do */
+
+.what-ido-parent{
+    margin: 60px auto;
+    text-align: center;
+}
+
+.what-i-do-cards-container{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.what-ido-parent h2{
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.what-ido-parent p{
+    margin-bottom: 30px;
+}
+
+.what-i-do-cards-container .what-i-do-card{
+    background-color: #fff8f3;
+    padding: 8px;
+    text-align: left;
+    border: 1px solid #fd6e0a;
+    border-radius: 10px;
+}
+
+.what-i-do-card img{
+    width: 20%;
+}
+
+.what-i-do-card h4{
+    margin-top: 30px;
+}
+
+.what-i-do-card p{
+    font-size: 15px;
+    margin-top: 25px;
 }
 
 
